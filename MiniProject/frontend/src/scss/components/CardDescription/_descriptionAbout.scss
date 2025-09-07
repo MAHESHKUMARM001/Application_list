@@ -1,0 +1,45 @@
+@use "../../base/base";
+
+.about-container {
+  // max-width: 1000px;
+  
+  
+  // padding-right: 10px 200px 10px 200px;
+  .about-project {
+    padding: 40px 0px;
+    // width: 80%;
+    margin: 10px 90px;
+
+    h1 {
+      padding: 10px 30px;
+      border-left: 5px solid base.$primary-color;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .about-content {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 0 30px;
+
+      p {
+        flex: 1;
+        font-size: 16px;
+        line-height: 1.8;
+        color: #333;
+        text-align: justify;
+      }
+
+      img {
+        flex-shrink: 0;
+        width: 400px;
+        height: 200px;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        object-fit: cover;
+      }
+    }
+  }
+}
